@@ -1,4 +1,4 @@
-﻿# mcc_desk_direct
+# mcc_desk_direct
 
 > **mcc_desk 직접 도입 채널** — 제조기술팀·연구소를 위한 제품·서비스 안내
 
@@ -19,7 +19,7 @@ docs/
 ├── .nojekyll
 ├── index.html            # 직접 도입 제품·서비스 상세 랜딩
 └── assets/
-    ├── css/mcc.css
+    ├── css/mcc2.css       # 공통 디자인 v2 (원본: 루트 저장소 design_system)
     ├── js/mcc.js
     └── img/
 ```
@@ -30,3 +30,7 @@ docs/
 cd docs
 python -m http.server 8000
 ```
+
+## 문의
+
+에이치제이와이즈 (HJwise) — hongjinwise@gmail.com
